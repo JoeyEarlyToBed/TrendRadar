@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-11-29T17:27:00.359754",
+  "generated_at": "2026-11-29T23:51:10.421462",
   "total": 700,
   "reports": [
+    {
+      "id": "2026-11-29-23-51",
+      "filename": "23-51.html",
+      "date": "2026-11-29",
+      "time": "23:51",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你",
+        "[开源实验] 受 vibeoffice 启发，用 Python + PySide6 复刻了一套 Office 2003 风格的跨平台办公套件 ATBOffice",
+        "Rosetta 2 即将退役，Mac 老应用何去何从？"
+      ],
+      "size": 125693,
+      "modified": "2026-11-29T23:51:07.440249",
+      "isNewest": true
+    },
     {
       "id": "2026-11-29-17-26",
       "filename": "17-26.html",
@@ -17,8 +35,7 @@
         "开源了一个小工具：把团队的 Skill、MCP、工作流放进一个 Git 仓库，一条命令装进 Claude Code / Codex / OpenCode"
       ],
       "size": 123964,
-      "modified": "2026-11-29T17:26:57.489028",
-      "isNewest": true
+      "modified": "2026-11-29T17:26:57.489028"
     },
     {
       "id": "2026-11-29-11-55",
@@ -10525,23 +10542,6 @@
       ],
       "size": 127670,
       "modified": "2026-06-28T00:41:15.409577"
-    },
-    {
-      "id": "2026-06-27-23-51",
-      "filename": "23-51.html",
-      "date": "2026-06-27",
-      "time": "23:51",
-      "title": "热点新闻分析",
-      "keywords": [],
-      "preview": [
-        "热点新闻分析",
-        "⚠️ 请求失败的平台",
-        "DSpark: Speculative decoding accelerates LLM inference [pdf]",
-        "The gap between open weights LLMs and closed source LLMs",
-        "为什么没人会喜欢你用 LLM 写出来的东西？"
-      ],
-      "size": 121248,
-      "modified": "2026-06-27T23:51:23.221777"
     },
     {
       "id": "2026-06-27-11-58",
