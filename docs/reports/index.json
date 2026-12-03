@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-03T12:39:12.853916",
-  "total": 705,
+  "generated_at": "2026-12-03T16:10:27.706358",
+  "total": 706,
   "reports": [
+    {
+      "id": "2026-12-03-16-10",
+      "filename": "16-10.html",
+      "date": "2026-12-03",
+      "time": "16:10",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "[开源自荐] Peek：原生 Swift 写的免费 macOS 菜单栏工具，系统监控、磁盘占用分析、还能截图标注、系统 tab 切换增强",
+        "App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你",
+        "DeepSeek开源昇腾推理代码 国产算力明年或“挑大梁” 产能瓶颈成决胜关键|深度"
+      ],
+      "size": 124567,
+      "modified": "2026-12-03T16:10:24.199845",
+      "isNewest": true
+    },
     {
       "id": "2026-12-03-12-39",
       "filename": "12-39.html",
@@ -17,8 +35,7 @@
         "NPM crossed 1T monthly downloads in September"
       ],
       "size": 130352,
-      "modified": "2026-12-03T12:39:08.934604",
-      "isNewest": true
+      "modified": "2026-12-03T12:39:08.934604"
     },
     {
       "id": "2026-12-03-10-21",
