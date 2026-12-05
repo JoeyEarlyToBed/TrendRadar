@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-05T18:05:16.286875",
+  "generated_at": "2026-12-05T18:38:37.385381",
   "total": 709,
   "reports": [
+    {
+      "id": "2026-12-05-18-38",
+      "filename": "18-38.html",
+      "date": "2026-12-05",
+      "time": "18:38",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "开源了一个 Rust 工具：在 Linux / macOS 上经 USB 或 Wi-Fi 控制真实 iPhone ，接入 Claude Code / Codex（免 Xcode，iOS 27+ 免 Apple ID）",
+        "[开源] 写了三个多月，DeepSeek Harness / DSH 跨机协同插件 dsh-zen-remote 3.0 发布",
+        "做了一个开源的 Mac 菜单栏工具，把 PopClip、Paste、Bartender 常用的那部分放进了一个 App"
+      ],
+      "size": 121100,
+      "modified": "2026-12-05T18:38:34.009593",
+      "isNewest": true
+    },
     {
       "id": "2026-12-05-18-05",
       "filename": "18-05.html",
@@ -17,8 +35,7 @@
         "[开源] 写了三个多月，DeepSeek Harness / DSH 跨机协同插件 dsh-zen-remote 3.0 发布"
       ],
       "size": 126093,
-      "modified": "2026-12-05T18:05:12.698932",
-      "isNewest": true
+      "modified": "2026-12-05T18:05:12.698932"
     },
     {
       "id": "2026-12-05-12-42",
@@ -5408,23 +5425,6 @@
       ],
       "size": 120115,
       "modified": "2026-09-06T19:42:48.081600"
-    },
-    {
-      "id": "2026-09-06-18-38",
-      "filename": "18-38.html",
-      "date": "2026-09-06",
-      "time": "18:38",
-      "title": "热点新闻分析",
-      "keywords": [],
-      "preview": [
-        "热点新闻分析",
-        "⚠️ 请求失败的平台",
-        "Isar Aerospace reaches orbit and deploys payloads on second flight",
-        "英伟达发布开源工具将闲置算力连成个人数据中心",
-        "日常修改，3秒生效：腾讯音乐 Android 秒编方案 Jugg 开源"
-      ],
-      "size": 122201,
-      "modified": "2026-09-06T18:38:12.641094"
     },
     {
       "id": "2026-09-06-11-05",
