@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-05T12:42:17.133009",
-  "total": 708,
+  "generated_at": "2026-12-05T18:05:16.286875",
+  "total": 709,
   "reports": [
+    {
+      "id": "2026-12-05-18-05",
+      "filename": "18-05.html",
+      "date": "2026-12-05",
+      "time": "18:05",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
+        "开源了一个 Rust 工具：在 Linux / macOS 上经 USB 或 Wi-Fi 控制真实 iPhone ，接入 Claude Code / Codex（免 Xcode，iOS 27+ 免 Apple ID）",
+        "[开源] 写了三个多月，DeepSeek Harness / DSH 跨机协同插件 dsh-zen-remote 3.0 发布"
+      ],
+      "size": 126093,
+      "modified": "2026-12-05T18:05:12.698932",
+      "isNewest": true
+    },
     {
       "id": "2026-12-05-12-42",
       "filename": "12-42.html",
@@ -17,8 +35,7 @@
         "大佬你是怎么管理多个 AI 的？我撸了个开源 Chrome/Edge 插件“过目”"
       ],
       "size": 120584,
-      "modified": "2026-12-05T12:42:12.938305",
-      "isNewest": true
+      "modified": "2026-12-05T12:42:12.938305"
     },
     {
       "id": "2026-12-05-04-29",
