@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-07T20:13:52.227927",
-  "total": 711,
+  "generated_at": "2026-12-08T09:20:23.295679",
+  "total": 712,
   "reports": [
+    {
+      "id": "2026-12-08-09-20",
+      "filename": "09-20.html",
+      "date": "2026-12-08",
+      "time": "09:20",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+        "做了个开源实时语音转文字本地推理，voice agent 相关",
+        "Bone 2D Cloud —— 网页版 2D 骨骼动画编辑器（Spine 替代，MIT 开源）"
+      ],
+      "size": 129770,
+      "modified": "2026-12-08T09:20:19.981508",
+      "isNewest": true
+    },
     {
       "id": "2026-12-07-20-13",
       "filename": "20-13.html",
@@ -17,8 +35,7 @@
         "用 Google Antigravity 踩遍登录和环境坑后，我开源了个 30 秒只读体检脚本 + Agent Skill"
       ],
       "size": 125366,
-      "modified": "2026-12-07T20:13:49.222486",
-      "isNewest": true
+      "modified": "2026-12-07T20:13:49.222486"
     },
     {
       "id": "2026-12-06-19-01",
