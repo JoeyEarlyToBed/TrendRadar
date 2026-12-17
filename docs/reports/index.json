@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-17T17:55:38.344872",
+  "generated_at": "2026-12-17T18:29:06.853397",
   "total": 724,
   "reports": [
+    {
+      "id": "2026-12-17-18-29",
+      "filename": "18-29.html",
+      "date": "2026-12-17",
+      "time": "18:29",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "靠近解锁 | 开源\nAndroid 设备自动解锁 Mac",
+        "开源了一个本地与局域网 NAS 短视频滑动播放器 AIxPlayer（Flutter + libmpv），无广防社死",
+        "开源一个设计 Skills 精选仓库：LinklyAI/awesome-ai-design-skills"
+      ],
+      "size": 119650,
+      "modified": "2026-12-17T18:29:04.038857",
+      "isNewest": true
+    },
     {
       "id": "2026-12-17-17-55",
       "filename": "17-55.html",
@@ -17,8 +35,7 @@
         "开源一个设计 Skills 精选仓库：LinklyAI/awesome-ai-design-skills"
       ],
       "size": 121267,
-      "modified": "2026-12-17T17:55:35.403776",
-      "isNewest": true
+      "modified": "2026-12-17T17:55:35.403776"
     },
     {
       "id": "2026-12-17-17-20",
@@ -1056,23 +1073,6 @@
       ],
       "size": 139122,
       "modified": "2026-11-28T20:05:05.886442"
-    },
-    {
-      "id": "2026-11-28-18-29",
-      "filename": "18-29.html",
-      "date": "2026-11-28",
-      "time": "18:29",
-      "title": "热点新闻分析",
-      "keywords": [],
-      "preview": [
-        "热点新闻分析",
-        "⚠️ 请求失败的平台",
-        "将星闪联接、端侧 AI、超高清音视频融入开源鸿蒙，上海海思介绍 Hi-OHOS 平台",
-        "Google&#x27;s DeepCrossAttention achieves comparable model quality up to 3x faster",
-        "分享一个开源磁盘清理、文件搜索工具"
-      ],
-      "size": 123897,
-      "modified": "2026-11-28T18:29:01.593286"
     },
     {
       "id": "2026-11-28-13-58",
