@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-17T16:09:34.479422",
+  "generated_at": "2026-12-17T16:42:57.286855",
   "total": 722,
   "reports": [
+    {
+      "id": "2026-12-17-16-42",
+      "filename": "16-42.html",
+      "date": "2026-12-17",
+      "time": "16:42",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password &#x27;MD5&#x27;",
+        "48GB 的 Mac 能跑多大的模型？我实测了 5 种 Qwen4 本地部署方案",
+        "沪电股份(002463.SZ)：适配224Gbps传输速率的核心产品已实现小批量供货，并启动支持448Gbps传输速率的产品预研"
+      ],
+      "size": 117810,
+      "modified": "2026-12-17T16:42:54.292689",
+      "isNewest": true
+    },
     {
       "id": "2026-12-17-16-09",
       "filename": "16-09.html",
@@ -17,8 +35,7 @@
         "Xrose 更新 v0.6.0，实验性集成了 tailremote 远程桌面"
       ],
       "size": 119908,
-      "modified": "2026-12-17T16:09:31.651074",
-      "isNewest": true
+      "modified": "2026-12-17T16:09:31.651074"
     },
     {
       "id": "2026-12-17-16-05",
@@ -7142,23 +7159,6 @@
       ],
       "size": 116963,
       "modified": "2026-08-01T16:58:40.549269"
-    },
-    {
-      "id": "2026-08-01-16-42",
-      "filename": "16-42.html",
-      "date": "2026-08-01",
-      "time": "16:42",
-      "title": "热点新闻分析",
-      "keywords": [],
-      "preview": [
-        "热点新闻分析",
-        "⚠️ 请求失败的平台",
-        "Windows 游戏模拟器 CrossOver 宣布原生 Apple Silicon 支持",
-        "SenseNova U1.5-Lite-Preview 开源了： 4K 生成、复杂排版和原生图像编辑",
-        "做了一个 Neovim 里的 AI 编程 Agent 前端 pi2.nvim，开源求交流"
-      ],
-      "size": 122351,
-      "modified": "2026-08-01T16:42:15.076745"
     },
     {
       "id": "2026-07-31-21-43",
