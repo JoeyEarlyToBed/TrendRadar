@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-17T16:05:35.972487",
-  "total": 721,
+  "generated_at": "2026-12-17T16:09:34.479422",
+  "total": 722,
   "reports": [
+    {
+      "id": "2026-12-17-16-09",
+      "filename": "16-09.html",
+      "date": "2026-12-17",
+      "time": "16:09",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "[开源] Starling：Rust 实现的 Nginx 兼容 Web 服务器与反向代理（内置自动 HTTPS）",
+        "用三个月 + 80B Token 做出开源版 Muse 后，我意识到要自己做 Tier0 用户",
+        "Xrose 更新 v0.6.0，实验性集成了 tailremote 远程桌面"
+      ],
+      "size": 119908,
+      "modified": "2026-12-17T16:09:31.651074",
+      "isNewest": true
+    },
     {
       "id": "2026-12-17-16-05",
       "filename": "16-05.html",
@@ -17,8 +35,7 @@
         "Xrose 更新 v0.6.0，实验性集成了 tailremote 远程桌面"
       ],
       "size": 119990,
-      "modified": "2026-12-17T16:05:32.506181",
-      "isNewest": true
+      "modified": "2026-12-17T16:05:32.506181"
     },
     {
       "id": "2026-12-17-15-31",
