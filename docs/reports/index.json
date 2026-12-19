@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-18T18:29:03.408350",
-  "total": 726,
+  "generated_at": "2026-12-19T15:03:49.842863",
+  "total": 727,
   "reports": [
+    {
+      "id": "2026-12-19-15-02",
+      "filename": "15-02.html",
+      "date": "2026-12-19",
+      "time": "15:02",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "看到 Anthropic 开源 Rattle，分享我这几个月做的另一条路线：零依赖双端原生 AI 编程语言 Dopant（内置汇编器 + 自举）",
+        "NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端",
+        "devs.you 开放产品收录（不限开源 / 公益站 / 独立产品 / 工具）"
+      ],
+      "size": 127126,
+      "modified": "2026-12-19T15:02:47.562259",
+      "isNewest": true
+    },
     {
       "id": "2026-12-18-18-29",
       "filename": "18-29.html",
@@ -17,8 +35,7 @@
         "[开源] Pith：做了个把本地 PDF、截图和 Obsidian 笔记整理成纯 Markdown 知识库，内置本机只读 MCP"
       ],
       "size": 126826,
-      "modified": "2026-12-18T18:29:00.361549",
-      "isNewest": true
+      "modified": "2026-12-18T18:29:00.361549"
     },
     {
       "id": "2026-12-17-23-34",
