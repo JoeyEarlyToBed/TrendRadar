@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-19T15:03:49.842863",
-  "total": 727,
+  "generated_at": "2026-12-20T04:47:07.797223",
+  "total": 728,
   "reports": [
+    {
+      "id": "2026-12-20-04-46",
+      "filename": "04-46.html",
+      "date": "2026-12-20",
+      "time": "04:46",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+        "开源了 Stow 的 Rust 同步引擎，聊聊为什么自己写了离线合并逻辑",
+        "港大开源 Game-Anything，把想学的知识做成小游戏"
+      ],
+      "size": 129837,
+      "modified": "2026-12-20T04:46:39.132117",
+      "isNewest": true
+    },
     {
       "id": "2026-12-19-15-02",
       "filename": "15-02.html",
@@ -17,8 +35,7 @@
         "devs.you 开放产品收录（不限开源 / 公益站 / 独立产品 / 工具）"
       ],
       "size": 127126,
-      "modified": "2026-12-19T15:02:47.562259",
-      "isNewest": true
+      "modified": "2026-12-19T15:02:47.562259"
     },
     {
       "id": "2026-12-18-18-29",
