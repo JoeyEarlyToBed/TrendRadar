@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-20T04:47:07.797223",
-  "total": 728,
+  "generated_at": "2026-12-20T09:23:50.739266",
+  "total": 729,
   "reports": [
+    {
+      "id": "2026-12-20-09-23",
+      "filename": "09-23.html",
+      "date": "2026-12-20",
+      "time": "09:23",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "开源 FilmLab · 光谱胶片暗房（Web App）",
+        "开源了 Stow 的 Rust 同步引擎，聊聊为什么自己写了离线合并逻辑",
+        "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say"
+      ],
+      "size": 133175,
+      "modified": "2026-12-20T09:23:47.097165",
+      "isNewest": true
+    },
     {
       "id": "2026-12-20-04-46",
       "filename": "04-46.html",
@@ -17,8 +35,7 @@
         "港大开源 Game-Anything，把想学的知识做成小游戏"
       ],
       "size": 129837,
-      "modified": "2026-12-20T04:46:39.132117",
-      "isNewest": true
+      "modified": "2026-12-20T04:46:39.132117"
     },
     {
       "id": "2026-12-19-15-02",
