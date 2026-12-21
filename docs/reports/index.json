@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-20T19:55:25.019082",
+  "generated_at": "2026-12-21T10:21:58.444700",
   "total": 729,
   "reports": [
+    {
+      "id": "2026-12-21-10-21",
+      "filename": "10-21.html",
+      "date": "2026-12-21",
+      "time": "10:21",
+      "title": "热点新闻分析",
+      "keywords": [],
+      "preview": [
+        "热点新闻分析",
+        "⚠️ 请求失败的平台",
+        "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+        "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样",
+        "太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！"
+      ],
+      "size": 120916,
+      "modified": "2026-12-21T10:21:53.924737",
+      "isNewest": true
+    },
     {
       "id": "2026-12-20-19-47",
       "filename": "19-47.html",
@@ -17,8 +35,7 @@
         "Anthropic开源编程语言Rattle！Rust危？"
       ],
       "size": 127114,
-      "modified": "2026-12-20T19:47:42.935843",
-      "isNewest": true
+      "modified": "2026-12-20T19:47:42.935843"
     },
     {
       "id": "2026-12-20-09-23",
@@ -835,23 +852,6 @@
       ],
       "size": 130352,
       "modified": "2026-12-03T12:39:08.934604"
-    },
-    {
-      "id": "2026-12-03-10-21",
-      "filename": "10-21.html",
-      "date": "2026-12-03",
-      "time": "10:21",
-      "title": "热点新闻分析",
-      "keywords": [],
-      "preview": [
-        "热点新闻分析",
-        "⚠️ 请求失败的平台",
-        "App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你",
-        "NPM crossed 1T monthly downloads in September",
-        "[开源] cospan: 让 Codex、Claude Code 与 AGY 互相协作"
-      ],
-      "size": 121360,
-      "modified": "2026-12-03T10:21:44.612454"
     },
     {
       "id": "2026-12-03-09-03",
